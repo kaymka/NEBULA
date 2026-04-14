@@ -1,0 +1,182 @@
+/* Анимации для появления элементов */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* Применение анимаций */
+
+.hero-badge {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.hero-title-wrapper {
+    animation: fadeInLeft 0.8s ease-out;
+}
+
+.hero-description {
+    animation: fadeInRight 0.8s ease-out 0.2s both;
+}
+
+.hero-cta {
+    animation: fadeInUp 0.6s ease-out 0.4s both;
+}
+
+.hero-stats {
+    animation: fadeInUp 0.6s ease-out 0.6s both;
+}
+
+.service-card {
+    animation: scaleIn 0.6s ease-out;
+    animation-fill-mode: both;
+}
+
+.card-1 {
+    animation-delay: 0.1s;
+}
+
+.card-2 {
+    animation-delay: 0.2s;
+}
+
+.card-3 {
+    animation-delay: 0.3s;
+}
+
+.card-4 {
+    animation-delay: 0.4s;
+}
+
+.work-item {
+    animation: scaleIn 0.6s ease-out;
+    animation-fill-mode: both;
+}
+
+.work-item:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.work-item:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.work-item:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.work-item:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.work-item:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.step {
+    animation: fadeInUp 0.6s ease-out;
+    animation-fill-mode: both;
+}
+
+.step:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.step:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.step:nth-child(5) {
+    animation-delay: 0.3s;
+}
+
+.step:nth-child(7) {
+    animation-delay: 0.4s;
+}
+
+.step:nth-child(9) {
+    animation-delay: 0.5s;
+}
+
+
+/* Анимация при скролле */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Hover анимации */
+
+.service-card,
+.work-item,
+.cta-button,
+.submit-btn,
+.backtop-btn {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+/* Загрузочная анимация */
+
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+.loading {
+    background: linear-gradient(90deg, #1a1a2a 25%, #2a2a3a 50%, #1a1a2a 75%);
+    background-size: 1000px 100%;
+    animation: shimmer 2s infinite;
+}
